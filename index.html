@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Johanna & Paolo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background: linear-gradient(to bottom, #f6e9e4, #ead8cc, #f3ebe6);
+    font-family:'Cormorant Garamond', serif;
+    color:#5a463f;
+    text-align:center;
+}
+
+section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:140px 25px;
+}
+
+h1{
+    font-family:'Great Vibes', cursive;
+    font-size:65px;
+    font-weight:normal;
+    margin:20px 0;
+}
+
+h2{
+    font-style:italic;
+    font-size:38px;
+    letter-spacing:4px;
+    margin-bottom:35px;
+}
+
+.gold{
+    color:#b89b5e;
+}
+
+p{
+    font-size:22px;
+    max-width:550px;
+    line-height:2;
+}
+
+.divider{
+    width:80px;
+    height:2px;
+    background:#b89b5e;
+    margin:30px 0;
+}
+
+.card{
+    background:white;
+    padding:45px;
+    border-radius:8px;
+    max-width:520px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.05);
+}
+
+button{
+    padding:14px 35px;
+    background:#b89b5e;
+    border:none;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    margin-top:25px;
+}
+
+input, textarea{
+    width:100%;
+    padding:14px;
+    margin:12px 0;
+    border:1px solid #e0d2c6;
+    background:#fff;
+}
+
+ul{
+    text-align:left;
+    font-size:21px;
+    line-height:2;
+}
+
+/* Corazón que late */
+.heart{
+    width:120px;
+    fill:#b89b5e;
+    animation:beat 1.4s infinite;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.15);}
+    100%{transform:scale(1);}
+}
+
+.icon{
+    width:160px;
+    margin-bottom:35px;
+}
+
+</style>
+</head>
+<body>
+
+<!-- INICIO -->
+<section>
+
+<svg class="heart" viewBox="0 0 24 24">
+<path d="M12 21s-6.7-4.6-9.3-8.2C.7 9.9 2.1 6 5.5 6c2 0 3.4 1.2 4.5 2.5C11.1 7.2 12.5 6 14.5 6 17.9 6 19.3 9.9 21.3 12.8 18.7 16.4 12 21 12 21z"/>
+</svg>
+
+<h1>Johanna & Paolo</h1>
+<p>Te elijo hoy y por el resto de mi vida</p>
+
+</section>
+
+<!-- CEREMONIA -->
+<section>
+
+<svg class="icon" viewBox="0 0 200 100">
+<circle cx="75" cy="50" r="35" stroke="#b89b5e" stroke-width="5" fill="none"/>
+<circle cx="125" cy="50" r="35" stroke="#d4af37" stroke-width="5" fill="none"/>
+</svg>
+
+<h2 class="gold">CEREMONIA</h2>
+<div class="divider"></div>
+
+<p>Noviembre</p>
+<p>Sábado 14 — 18:00 PM</p>
+<p>Parroquia San Diego de Alcalá</p>
+
+<a href="https://maps.app.goo.gl/DnjwgDuxEFrM9HLe9" target="_blank">
+<button>¿Cómo llegar?</button>
+</a>
+
+</section>
+
+<!-- CELEBRACIÓN -->
+<section>
+
+<svg class="icon" viewBox="0 0 120 160" fill="none" stroke="#b89b5e" stroke-width="3">
+<path d="M25 15 h20 l-5 50 a15 15 0 0 1 -10 0 z"/>
+<line x1="35" y1="65" x2="35" y2="120"/>
+<line x1="20" y1="120" x2="50" y2="120"/>
+
+<path d="M75 15 h20 l-5 50 a15 15 0 0 1 -10 0 z"/>
+<line x1="85" y1="65" x2="85" y2="120"/>
+<line x1="70" y1="120" x2="100" y2="120"/>
+</svg>
+
+<h2 class="gold">CELEBRACIÓN</h2>
+<div class="divider"></div>
+
+<p>Noviembre</p>
+<p>Sábado 14 — 21:00 PM</p>
+<p>Sala de eventos</p>
+
+</section>
+
+<!-- MÚSICA -->
+<section>
+
+<svg class="icon" viewBox="0 0 120 150" fill="#b89b5e">
+<path d="M40 20 v70 a10 10 0 1 1 -8 -10 v-60 l50 -10 v70 a10 10 0 1 1 -8 -10 v-60z"/>
+</svg>
+
+<h2 class="gold">MÚSICA</h2>
+<div class="divider"></div>
+
+<p>¿Cuál es la canción que no puede faltar en la lista de reproducción?</p>
+
+<div class="card">
+<input type="text" placeholder="Sugerir canción">
+<input type="text" placeholder="Nombre del artista">
+<button>Enviar</button>
+</div>
+
+</section>
+
+<!-- DRESS CODE -->
+<section>
+
+<h2 class="gold">DRESS CODE</h2>
+<div class="divider"></div>
+
+<div class="card">
+<ul>
+<li>Elegante.</li>
+<li>El blanco está reservado para la novia.</li>
+</ul>
+</div>
+
+</section>
+
+<!-- CONFIRMACIÓN -->
+<section>
+
+<h2 class="gold">CONFIRMACIÓN</h2>
+<div class="divider"></div>
+
+<div class="card">
+<p>¿Nos acompañas en este día tan especial?</p>
+
+<label><input type="radio" name="asistencia"> Sí, asisto.</label><br>
+<label><input type="radio" name="asistencia"> No puedo.</label><br>
+
+<input type="text" placeholder="Nombre completo">
+<textarea placeholder="Información importante (vegetariano/a, alérgico/a...)"></textarea>
+
+<button>Enviar</button>
+</div>
+
+</section>
+
+</body>
+</html>
